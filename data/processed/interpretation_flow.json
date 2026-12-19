@@ -1,0 +1,99 @@
+{
+  "note": "책 '나의 사주 읽는 법'(5단계)과 '사주를 해석하는 3가지 방법'의 순서. 단계마다 사주에서 계산한 값을 메타데이터로 써서 해당 데이터만 꺼낸다.",
+  "stem_to_name": {
+    "갑": "갑목",
+    "을": "을목",
+    "병": "병화",
+    "정": "정화",
+    "무": "무토",
+    "기": "기토",
+    "경": "경금",
+    "신": "신금",
+    "임": "임수",
+    "계": "계수"
+  },
+  "steps": [
+    {
+      "order": 0,
+      "name": "만세력 계산",
+      "book_step": "①",
+      "engine": "코드(sajupy)",
+      "input": "생년월일시·성별·출생지",
+      "output": "연·월·일·시 8글자, 진태양시 보정"
+    },
+    {
+      "order": 1,
+      "name": "일간·일주 (나의 기본 기운)",
+      "book_step": "②",
+      "engine": "RAG2 + RAG1(일간 천간 편)",
+      "metadata": {
+        "RAG2": "ilju = 일주 이름(예: 갑자)",
+        "RAG1": "topic_keys ∋ '천간:{일간 이름}' (예: 천간:갑목)"
+      },
+      "data": {
+        "RAG2 청크": 551
+      }
+    },
+    {
+      "order": 2,
+      "name": "천간·지지 기운 (일간 주변 글자)",
+      "book_step": "③",
+      "engine": "RAG1 (stage=2)",
+      "metadata": {
+        "RAG1": "topic_keys ∋ '천간:{월간·시간·연간}', '지지:{연지·월지·일지·시지}'"
+      },
+      "data": {
+        "book": 159,
+        "vault": 33
+      }
+    },
+    {
+      "order": 3,
+      "name": "오행·간지의 흐름 (상생·상극)",
+      "book_step": "해석 방법 1~2단계",
+      "engine": "RAG1 (stage=3, 필요 시 stage=2의 kind=strong_saju)",
+      "metadata": {
+        "RAG1": "오행 분포·상생상극 흐름 → topic_keys ∋ '오행:개념'. 특정 천간이 우세하면 topic_keys ∋ '천간:{우세 천간}' + kind=strong_saju"
+      },
+      "data": {
+        "book": 16,
+        "vault": 19,
+        "strong_saju 청크(stage 2에 포함)": 11
+      }
+    },
+    {
+      "order": 4,
+      "name": "십신 (일간 기준 관계)",
+      "book_step": "④ / 해석 방법 3단계",
+      "engine": "RAG1 (stage=4)",
+      "metadata": {
+        "RAG1": "topic_keys ∋ '십신:{사주에서 강하거나 핵심인 십신}'. 한 십신이 많으면 kind=sipsin_excess 우선"
+      },
+      "computed_by": "십신 표(data/rules/sipsin_matrix.json). 지지의 십신은 지지의 정기 천간 기준",
+      "data": {
+        "book": 133,
+        "vault": 49,
+        "sipsin_excess 청크": 65
+      }
+    },
+    {
+      "order": 5,
+      "name": "종합 해설",
+      "book_step": "⑤",
+      "engine": "프롬프트 조립 + LLM",
+      "input": "사주 JSON + 1~4단계 검색 결과 + 대화 맥락"
+    },
+    {
+      "order": 6,
+      "name": "심화 (책 기본 권 밖: 합충·용신·격국·대운·신살 등)",
+      "book_step": "책 기본 권 밖",
+      "engine": "RAG1 (stage=5, vault만 근거)",
+      "metadata": {
+        "RAG1": "합충·용신·격국·대운 등은 룰 엔진이 필요(미구현). 질문이 해당 주제일 때만 category로 검색"
+      },
+      "data": {
+        "vault": 263
+      }
+    }
+  ]
+}

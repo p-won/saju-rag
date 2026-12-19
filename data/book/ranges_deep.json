@@ -1,0 +1,276 @@
+{
+ "book": "나의사주명리 심화",
+ "ocr_dir": "data/book/ocr/나의사주명리_심화",
+ "id_prefix": "deep",
+ "page_map": [
+  {
+   "printed_to": 174,
+   "offset": 1
+  },
+  {
+   "printed_from": 175,
+   "offset": 3
+  }
+ ],
+ "page_map_note": "인쇄 쪽 번호 기준. 앞부분은 PDF 쪽 = 인쇄 쪽 + 1. PDF 176~177쪽은 174~175쪽이 그대로 중복된 쪽이라 건너뛰고, 그 뒤는 PDF 쪽 = 인쇄 쪽 + 3.",
+ "ranges": [
+  {
+   "printed": [
+    11,
+    19
+   ],
+   "chapter": "1장 십신의 심화",
+   "topic": "생과 극으로 살펴본 십신·생의 관계·극의 관계",
+   "kind": "concept"
+  },
+  {
+   "printed": [
+    33,
+    40
+   ],
+   "chapter": "1장 십신의 심화",
+   "topic": "식상이 많은 사주",
+   "split_heading": "필요한 기운",
+   "parts": [
+    "특징",
+    "필요한 기운"
+   ],
+   "kinds": [
+    "excess_traits",
+    "excess_needs"
+   ]
+  },
+  {
+   "printed": [
+    41,
+    44
+   ],
+   "chapter": "1장 십신의 심화",
+   "topic": "식상이 부족한 사주",
+   "split_heading": "필요한 기운",
+   "parts": [
+    "특징",
+    "필요한 기운"
+   ],
+   "kinds": [
+    "lack_traits",
+    "lack_needs"
+   ]
+  },
+  {
+   "printed": [
+    45,
+    53
+   ],
+   "chapter": "1장 십신의 심화",
+   "topic": "재성이 많은 사주",
+   "split_heading": "필요한 기운",
+   "parts": [
+    "특징",
+    "필요한 기운"
+   ],
+   "kinds": [
+    "excess_traits",
+    "excess_needs"
+   ]
+  },
+  {
+   "printed": [
+    54,
+    57
+   ],
+   "chapter": "1장 십신의 심화",
+   "topic": "재성이 부족한 사주",
+   "split_heading": "필요한 기운",
+   "parts": [
+    "특징",
+    "필요한 기운"
+   ],
+   "kinds": [
+    "lack_traits",
+    "lack_needs"
+   ]
+  },
+  {
+   "printed": [
+    58,
+    66
+   ],
+   "chapter": "1장 십신의 심화",
+   "topic": "관성이 많은 사주",
+   "split_heading": "필요한 기운",
+   "parts": [
+    "특징",
+    "필요한 기운"
+   ],
+   "kinds": [
+    "excess_traits",
+    "excess_needs"
+   ]
+  },
+  {
+   "printed": [
+    67,
+    71
+   ],
+   "chapter": "1장 십신의 심화",
+   "topic": "관성이 부족한 사주",
+   "split_heading": "필요한 기운",
+   "parts": [
+    "특징",
+    "필요한 기운"
+   ],
+   "kinds": [
+    "lack_traits",
+    "lack_needs"
+   ]
+  },
+  {
+   "printed": [
+    72,
+    81
+   ],
+   "chapter": "1장 십신의 심화",
+   "topic": "인성이 많은 사주",
+   "split_heading": "필요한 기운",
+   "parts": [
+    "특징",
+    "필요한 기운"
+   ],
+   "kinds": [
+    "excess_traits",
+    "excess_needs"
+   ]
+  },
+  {
+   "printed": [
+    82,
+    86
+   ],
+   "chapter": "1장 십신의 심화",
+   "topic": "인성이 부족한 사주",
+   "split_heading": "필요한 기운",
+   "parts": [
+    "특징",
+    "필요한 기운"
+   ],
+   "kinds": [
+    "lack_traits",
+    "lack_needs"
+   ]
+  },
+  {
+   "printed": [
+    87,
+    95
+   ],
+   "chapter": "1장 십신의 심화",
+   "topic": "비겁이 많은 사주",
+   "split_heading": "필요한 기운",
+   "parts": [
+    "특징",
+    "필요한 기운"
+   ],
+   "kinds": [
+    "excess_traits",
+    "excess_needs"
+   ]
+  },
+  {
+   "printed": [
+    96,
+    99
+   ],
+   "chapter": "1장 십신의 심화",
+   "topic": "비겁이 부족한 사주",
+   "split_heading": "필요한 기운",
+   "parts": [
+    "특징",
+    "필요한 기운"
+   ],
+   "kinds": [
+    "lack_traits",
+    "lack_needs"
+   ]
+  },
+  {
+   "printed": [
+    261,
+    264
+   ],
+   "chapter": "4장 길흉화복과 균형",
+   "topic": "비겁이 많은 사주의 용신",
+   "kind": "yongsin"
+  },
+  {
+   "printed": [
+    265,
+    267
+   ],
+   "chapter": "4장 길흉화복과 균형",
+   "topic": "식상이 많은 사주의 용신",
+   "kind": "yongsin"
+  },
+  {
+   "printed": [
+    268,
+    271
+   ],
+   "chapter": "4장 길흉화복과 균형",
+   "topic": "재성이 많은 사주의 용신",
+   "kind": "yongsin"
+  },
+  {
+   "printed": [
+    272,
+    275
+   ],
+   "chapter": "4장 길흉화복과 균형",
+   "topic": "관성이 많은 사주의 용신",
+   "kind": "yongsin"
+  },
+  {
+   "printed": [
+    276,
+    279
+   ],
+   "chapter": "4장 길흉화복과 균형",
+   "topic": "인성이 많은 사주의 용신",
+   "kind": "yongsin"
+  }
+ ],
+ "excluded_by_request": "1~10쪽, 20~32쪽(룰 엔진용으로 따로 추출), 100~102쪽, 103~106쪽·131~260쪽·280쪽~끝(목록에 없는 쪽)",
+ "rule_sources": [
+  {
+   "name": "왕상휴수사",
+   "printed": [
+    20,
+    32
+   ],
+   "file": "deep_p020-032_wangsanghyusu.md",
+   "also_rag": false,
+   "rule": "계절이나 주변 기운에 따른 기세·상태(왕·상·휴·수·사) 판정 룰"
+  },
+  {
+   "name": "십신 그룹 많음·부족의 특징과 필요한 기운",
+   "printed": [
+    33,
+    100
+   ],
+   "file": "deep_p033-100_sipsin_flags.md",
+   "also_rag": true,
+   "rule": "각 십신 그룹(식상·재성·관성·인성·비겁)이 많거나 부족할 때의 플래그와 보완 기운. 본문은 RAG 위주로 넣고, 한 그룹이 3개 이상이면 '많다'로 판단하는 룰을 추가"
+  },
+  {
+   "name": "천간의 본질과 극·합",
+   "printed": [
+    107,
+    130
+   ],
+   "file": "deep_p107-130_cheongan_hap_geuk.md",
+   "also_rag": false,
+   "rule": "천간 사이의 합·극 쌍과 성립 조건. 어느 자리끼리 만났는지(예: year_gan과 month_gan, day_gan과 seun_gan)를 지정하고, 그 아래에 규칙을 코드로 제시"
+  }
+ ],
+ "output": "data/processed/book_deep_chunks.jsonl"
+}

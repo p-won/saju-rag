@@ -1,0 +1,16 @@
+# IDE
+.idea/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+
+# Vector DB / local data
+chroma_db/
+
+# macOS
+.DS_Store
